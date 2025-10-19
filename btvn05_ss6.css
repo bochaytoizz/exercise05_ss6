@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.body-1{
+    height: 50px;
+    background: #4caf50;
+    color: white;
+    position: relative;
+}
+.body-1 .span-1{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    
+}
+.body-1 .span-2{
+    position: absolute;
+     top: 10px;
+     right: 240px;
+}
+.body-1 .span-3{
+    position: absolute;
+     top: 10px;
+     right: 172px;
+}
+.body-1 .span-4{
+    position: absolute;
+     top: 10px;
+     right: 92px;
+}
+.body-1 .span-5{
+    position: absolute;
+     top: 10px;
+     right: 20px;
+}
+.body-2{
+    background: #f4f4f4;
+    height: 300px;
+    position: relative;
+}
+.body-2 .nd{
+    position: absolute;
+    top: 30%;
+    left: 40%;
+  
+}
+.body-2 .nd2{
+    position: absolute;
+    top: 45%;
+    left: 42%;
+      
+}
+.body-2 .bt{
+     background:  #4caf50;
+     color: white;
+     width: 100px;
+     height: 30px;
+     position: absolute;
+     bottom: 50px;
+     left: 50px;
+     border: none;
+     border-radius: 3px;
+     position: absolute;
+    top: 55%;
+    left: 48%;
+}
+.body-3{
+    height: 100px;
+    position: relative;
+}
+.body-3 .bt{
+    background: #dddddd;
+    height: 66px;
+    width: 450px;
+    border: none;
+    border-radius: 3px;
+    margin-top:20px;
+    margin-bottom: 20px;
+}
+.body-3 .nd2{
+    margin-left: 40px;
+}
+.body-3 .nd3{
+    margin-left: 40px;
+}
+
+
+.body-4{
+    height: 50px;
+    background:#333333;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
